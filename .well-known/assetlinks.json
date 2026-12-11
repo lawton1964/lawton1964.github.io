@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.lawton1964.diverseuniverse",
+      "sha256_cert_fingerprints": [
+        "74:77:28:08:C2:06:2D:AC:76:3C:DD:06:43:AA:04:75:29:D6:40:0A:FB:BA:D1:9B:C6:D7:86:C9:AD:AC:08:71"
+      ]
+    }
+  }
+]
